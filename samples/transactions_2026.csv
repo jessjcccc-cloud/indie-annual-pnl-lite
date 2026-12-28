@@ -1,0 +1,13 @@
+tx_id,date,source,merchant,amount_usd
+TX-1001,2026-01-14,Stripe,SaaS Subscriptions Payout,4820.00
+TX-1002,2026-01-15,Stripe,Stripe Fee Settlement,-149.42
+TX-1003,2026-01-20,Bank,Hetzner Cloud VPS,-68.50
+TX-1004,2026-02-05,PayPal,Contra UI Designer Contractor,-650.00
+TX-1005,2026-03-11,Bank,Cursor Pro Subscription,-40.00
+TX-1006,2026-04-18,Stripe,Digital Downloads Payout,6150.00
+TX-1007,2026-05-02,Bank,AWS CloudFront & S3,-142.80
+TX-1008,2026-05-02,Bank,AWS CloudFront & S3,-142.80
+TX-1009,2026-07-22,Stripe,Annual Plan Renewals,7490.00
+TX-1010,2026-08-09,Bank,Apple Store Mac Studio Monitor,-899.00
+TX-1011,2026-10-15,PayPal,Newsletter Sponsor Placement,-320.00
+TX-1012,2026-11-28,Stripe,Black Friday Bundle Payout,9840.00
